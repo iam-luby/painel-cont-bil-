@@ -21,7 +21,7 @@ button,.bt{font:inherit;background:var(--l);color:#14243a;border:0;border-radius
 <header><button style="float:right" onclick="sair()">Sair</button><h1>Painel Contábil</h1><nav id="n"></nav><input id="q" type="search" aria-label="Pesquisar nesta aba" placeholder="Pesquisar nesta aba" oninput="filtra()" style="margin:8px 0"></header><main id="m"></main>
 <script>
 // PREENCHA com os dados do seu projeto Supabase
-const SUPA_URL='COLE_A_URL_AQUI',SUPA_KEY='COLE_A_CHAVE_PUBLICA_AQUI';
+const SUPA_URL='https://gkplpaijuflrnvdqfqye.supabase.co',SUPA_KEY='sb_publishable_O6pn_FIqFdezu_pzgE4eKA_QGXgm5S6';
 const $=i=>document.getElementById(i),v=i=>$(i).value,num=i=>+v(i)||0;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const R=n=>(+n||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
